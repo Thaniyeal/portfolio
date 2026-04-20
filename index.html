@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thaniyeal P | Sr. SEO Analyst – B2B SEO & Automation</title>
+<meta name="description" content="Sr. SEO Analyst with 3 years of B2B experience. Specialist in SEO automation, LLM visibility, and scalable growth strategies using n8n and MCP.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-deepest: #050d1a;
+    --navy-deep: #0a1628;
+    --navy-mid: #0f2040;
+    --navy-accent: #1a3560;
+    --navy-bright: #1e4080;
+    --gold: #c8a96e;
+    --gold-light: #e8c989;
+    --cyan: #4fc3f7;
+    --cyan-glow: rgba(79, 195, 247, 0.15);
+    --white: #f0f4ff;
+    --white-dim: rgba(240, 244, 255, 0.7);
+    --white-faint: rgba(240, 244, 255, 0.12);
+    --card-bg: rgba(15, 32, 64, 0.8);
+    --card-border: rgba(200, 169, 110, 0.2);
+    --shadow-gold: 0 8px 40px rgba(200, 169, 110, 0.12);
+    --shadow-blue: 0 8px 40px rgba(79, 195, 247, 0.1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy-deepest);
+    color: var(--white);
+    overflow-x: hidden;
+    line-height: 1.7;
+  }
+
+  /* ====== HERO ====== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 2rem;
+    background: radial-gradient(ellipse at 30% 50%, rgba(30, 64, 128, 0.4) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(79, 195, 247, 0.08) 0%, transparent 50%),
+                var(--navy-deepest);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(200, 169, 110, 0.04) 0%, transparent 40%),
+      linear-gradient(135deg, transparent 40%, rgba(79, 195, 247, 0.03) 100%);
+    pointer-events: none;
+  }
+
+  /* Animated grid lines */
+  .grid-lines {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(79, 195, 247, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(79, 195, 247, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: gridMove 20s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes gridMove {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(60px); }
+  }
+
+  /* Floating orbs */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.25;
+    animation: float 8s ease-in-out infinite;
+    pointer-events: none;
+  }
+  .orb-1 { width: 400px; height: 400px; background: var(--navy-bright); top: -100px; right: -80px; animation-delay: 0s; }
+  .orb-2 { width: 300px; height: 300px; background: rgba(79, 195, 247, 0.5); bottom: 0; left: -60px; animation-delay: -3s; }
+  .orb-3 { width: 200px; height: 200px; background: var(--gold); top: 40%; right: 10%; animation-delay: -5s; opacity: 0.1; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-20px) scale(1.03); }
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white-faint);
+    border: 1px solid rgba(200, 169, 110, 0.3);
+    border-radius: 100px;
+    padding: 6px 18px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.2s;
+  }
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+
+  h1.hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--white) 0%, var(--cyan) 50%, var(--gold-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.4s;
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    font-weight: 300;
+    color: var(--white-dim);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.6s;
+  }
+
+  .hero-tagline {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    color: var(--white-dim);
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 0.8s;
+  }
+
+  .hero-contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.9s ease forwards 1s;
+  }
+
+  .contact-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white-faint);
+    border: 1px solid var(--card-border);
+    border-radius: 100px;
+    padding: 8px 20px;
+    font-size: 0.85rem;
+    color: var(--white-dim);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+  }
+  .contact-pill:hover {
+    background: rgba(200, 169, 110, 0.15);
+    border-color: var(--gold);
+    color: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(200, 169, 110, 0.2);
+  }
+  .contact-pill svg { width: 14px; height: 14px; }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: var(--white-dim);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards 1.5s;
+  }
+  .scroll-line {
+    width: 1px;
+    height: 50px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollDrop 2s ease-in-out infinite;
+  }
+  @keyframes scrollDrop {
+    0%,100%{transform:scaleY(0);transform-origin:top} 
+    50%{transform:scaleY(1);transform-origin:top}
+  }
+
+  /* ====== SECTIONS ====== */
+  section {
+    padding: 5rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, rgba(200,169,110,0.4), transparent);
+    max-width: 80px;
+  }
+
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  h3.subsection-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+
+  /* ====== ABOUT ====== */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  .about-text {
+    font-size: 1.05rem;
+    color: var(--white-dim);
+    line-height: 1.8;
+  }
+
+  /* ====== WHAT I DO ====== */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .skill-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: var(--shadow-gold);
+    backdrop-filter: blur(12px);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+  }
+  .skill-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .skill-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(200, 169, 110, 0.5);
+    box-shadow: 0 20px 60px rgba(200, 169, 110, 0.15), 0 0 0 1px rgba(200,169,110,0.1);
+  }
+  .skill-card:hover::before { opacity: 1; }
+
+  .skill-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--navy-accent), var(--navy-bright));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid var(--card-border);
+  }
+  .skill-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+  .skill-card p { font-size: 0.88rem; color: var(--white-dim); line-height: 1.6; }
+
+  /* ====== HIGHLIGHTS ====== */
+  .highlights-section {
+    background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy-deep) 100%);
+    border-radius: 24px;
+    padding: 3rem;
+    border: 1px solid var(--card-border);
+    box-shadow: var(--shadow-gold);
+    margin: 0 auto;
+    max-width: 1100px;
+  }
+
+  .highlights-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-top: 2rem;
+  }
+  .highlights-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: var(--white-dim);
+    padding: 1rem 1.2rem;
+    background: var(--white-faint);
+    border-radius: 12px;
+    border: 1px solid rgba(79, 195, 247, 0.1);
+    transition: all 0.3s ease;
+  }
+  .highlights-list li:hover {
+    background: rgba(79, 195, 247, 0.08);
+    border-color: rgba(79, 195, 247, 0.3);
+    color: var(--white);
+    transform: translateX(4px);
+  }
+  .hl-dot {
+    width: 8px; height: 8px; min-width: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    margin-top: 7px;
+    box-shadow: 0 0 8px var(--gold);
+  }
+
+  /* ====== STATS ====== */
+  .stats-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    justify-content: center;
+  }
+  .stat-card {
+    flex: 1;
+    min-width: 160px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow-blue);
+    transition: all 0.35s ease;
+    backdrop-filter: blur(10px);
+  }
+  .stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cyan);
+    box-shadow: 0 0 30px rgba(79, 195, 247, 0.2);
+  }
+  .stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--cyan), var(--gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .stat-label { font-size: 0.8rem; color: var(--white-dim); letter-spacing: 0.05em; }
+
+  /* ====== CLIENT CARDS ====== */
+  .client-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-gold);
+    backdrop-filter: blur(12px);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .client-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(79,195,247,0.05) 0%, transparent 60%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .client-card:hover::after { opacity: 1; }
+  .client-card:hover {
+    border-color: rgba(79, 195, 247, 0.3);
+    box-shadow: 0 20px 60px rgba(79, 195, 247, 0.1);
+    transform: translateY(-3px);
+  }
+
+  .client-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--card-border);
+  }
+  .client-emoji {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, var(--navy-accent), var(--navy-bright));
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem;
+    border: 1px solid var(--card-border);
+  }
+  .client-meta h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--white);
+    margin-bottom: 2px;
+  }
+  .client-meta span {
+    font-size: 0.8rem;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .client-domain {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(79,195,247,0.08);
+    border: 1px solid rgba(79,195,247,0.2);
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 0.82rem;
+    color: var(--cyan);
+    text-decoration: none;
+    margin: 0 4px 4px 0;
+    transition: all 0.25s;
+  }
+  .client-domain:hover { background: rgba(79,195,247,0.15); border-color: var(--cyan); }
+
+  .client-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .client-section h4 {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+  .client-section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .client-section ul li {
+    font-size: 0.9rem;
+    color: var(--white-dim);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+  .client-section ul li::before {
+    content: '→';
+    color: var(--cyan);
+    font-size: 0.75rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+  }
+
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  .result-item {
+    background: linear-gradient(135deg, rgba(79,195,247,0.06), rgba(200,169,110,0.04));
+    border: 1px solid rgba(79,195,247,0.15);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+  }
+  .result-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--cyan);
+    display: block;
+  }
+  .result-desc { font-size: 0.75rem; color: var(--white-dim); margin-top: 2px; }
+
+  /* ====== TOOLS ====== */
+  .tools-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 1.5rem;
+  }
+  .tool-tag {
+    background: var(--white-faint);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+    color: var(--white-dim);
+    transition: all 0.25s;
+    cursor: default;
+  }
+  .tool-tag:hover {
+    background: rgba(200,169,110,0.12);
+    border-color: var(--gold);
+    color: var(--gold-light);
+    transform: scale(1.05);
+  }
+
+  /* ====== OTHER CLIENTS ====== */
+  .other-clients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 1.5rem;
+  }
+  .other-client-tag {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    color: var(--white-dim);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+  }
+  .other-client-tag:hover {
+    border-color: var(--gold);
+    color: var(--gold-light);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(200,169,110,0.15);
+  }
+
+  /* ====== FOOTER ====== */
+  footer {
+    background: var(--navy-deep);
+    border-top: 1px solid var(--card-border);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+  footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+  footer p { color: var(--white-dim); margin-bottom: 2rem; }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+  .footer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, var(--navy-accent), var(--navy-bright));
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 0.9rem;
+    color: var(--white);
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  .footer-btn:hover {
+    background: linear-gradient(135deg, var(--gold), #a8804a);
+    color: var(--navy-deepest);
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(200, 169, 110, 0.3);
+  }
+  .copyright {
+    margin-top: 2.5rem;
+    font-size: 0.8rem;
+    color: rgba(240,244,255,0.3);
+  }
+
+  /* ====== SCROLL ANIMATIONS ====== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+  .stagger-children > * {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .stagger-children.visible > *:nth-child(1) { opacity:1;transform:none;transition-delay:0.1s; }
+  .stagger-children.visible > *:nth-child(2) { opacity:1;transform:none;transition-delay:0.2s; }
+  .stagger-children.visible > *:nth-child(3) { opacity:1;transform:none;transition-delay:0.3s; }
+  .stagger-children.visible > *:nth-child(4) { opacity:1;transform:none;transition-delay:0.4s; }
+  .stagger-children.visible > *:nth-child(5) { opacity:1;transform:none;transition-delay:0.5s; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  /* nav removed */
+
+  /* ====== DIVIDER ====== */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--card-border), transparent);
+    margin: 1rem 0;
+  }
+
+  /* ====== SECTION WRAPPER ====== */
+  .section-wrapper {
+    padding: 5rem 2rem;
+  }
+  .section-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  /* ====== ALT BG ====== */
+  .bg-alt {
+    background: linear-gradient(180deg, var(--navy-deepest) 0%, rgba(15,32,64,0.3) 50%, var(--navy-deepest) 100%);
+  }
+
+  /* ====== TIMELINE ====== */
+  .timeline-section { padding: 5rem 2rem; }
+  .timeline-inner { max-width: 900px; margin: 0 auto; }
+
+  .timeline {
+    position: relative;
+    margin-top: 3rem;
+    padding-left: 0;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), var(--cyan), var(--gold));
+    opacity: 0.4;
+  }
+
+  .tl-item {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: calc(50% + 2.5rem);
+    margin-bottom: 3rem;
+    position: relative;
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .tl-item.right {
+    justify-content: flex-start;
+    padding-right: 0;
+    padding-left: calc(50% + 2.5rem);
+    transform: translateX(40px);
+  }
+  .tl-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  /* Centre dot */
+  .tl-item::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 1.4rem;
+    transform: translate(-50%, -50%);
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    background: var(--navy-deepest);
+    box-shadow: 0 0 12px rgba(200,169,110,0.5);
+    z-index: 2;
+  }
+  .tl-item.cyan-dot::after {
+    border-color: var(--cyan);
+    box-shadow: 0 0 12px rgba(79,195,247,0.5);
+  }
+  .tl-item.edu-dot::after {
+    border-color: #a78bfa;
+    box-shadow: 0 0 12px rgba(167,139,250,0.5);
+  }
+
+  .tl-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.4rem 1.6rem;
+    max-width: 380px;
+    box-shadow: var(--shadow-gold);
+    backdrop-filter: blur(12px);
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  .tl-card:hover {
+    border-color: rgba(200,169,110,0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(200,169,110,0.15);
+  }
+
+  /* Arrow pointer toward centre line */
+  .tl-item:not(.right) .tl-card::after {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 1.2rem;
+    border: 8px solid transparent;
+    border-left-color: var(--card-border);
+  }
+  .tl-item.right .tl-card::after {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 1.2rem;
+    border: 8px solid transparent;
+    border-right-color: var(--card-border);
+  }
+
+  .tl-year {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.35rem;
+  }
+  .tl-item.cyan-dot .tl-year { color: var(--cyan); }
+  .tl-item.edu-dot .tl-year { color: #a78bfa; }
+
+  .tl-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--white);
+    margin-bottom: 0.2rem;
+  }
+  .tl-card .tl-sub {
+    font-size: 0.82rem;
+    color: var(--gold-light);
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+  }
+  .tl-card p {
+    font-size: 0.88rem;
+    color: var(--white-dim);
+    line-height: 1.6;
+  }
+  .tl-badge {
+    display: inline-block;
+    background: rgba(167,139,250,0.15);
+    border: 1px solid rgba(167,139,250,0.3);
+    border-radius: 6px;
+    padding: 2px 10px;
+    font-size: 0.78rem;
+    color: #a78bfa;
+    margin-top: 0.6rem;
+  }
+  .tl-badge.cyan {
+    background: rgba(79,195,247,0.1);
+    border-color: rgba(79,195,247,0.3);
+    color: var(--cyan);
+  }
+  .tl-badge.gold {
+    background: rgba(200,169,110,0.1);
+    border-color: rgba(200,169,110,0.3);
+    color: var(--gold-light);
+  }
+
+  @media (max-width: 700px) {
+    .timeline::before { left: 16px; }
+    .tl-item, .tl-item.right {
+      justify-content: flex-start;
+      padding-left: 3rem;
+      padding-right: 0;
+      transform: translateX(-20px);
+    }
+    .tl-item::after { left: 16px; }
+    .tl-item:not(.right) .tl-card::after,
+    .tl-item.right .tl-card::after { display: none; }
+    .tl-card { max-width: 100%; }
+  }
+
+  .channel-table {
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .channel-header {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 2fr 1.2fr;
+    gap: 0.5rem;
+    padding: 0.7rem 1.2rem;
+    background: rgba(200,169,110,0.08);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border-bottom: 1px solid var(--card-border);
+  }
+  .channel-row {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 2fr 1.2fr;
+    gap: 0.5rem;
+    padding: 0.75rem 1.2rem;
+    font-size: 0.85rem;
+    color: var(--white-dim);
+    border-bottom: 1px solid rgba(200,169,110,0.07);
+    align-items: center;
+    transition: background 0.2s;
+  }
+  .channel-row:last-child { border-bottom: none; }
+  .channel-row:hover { background: rgba(79,195,247,0.05); color: var(--white); }
+  .ch-name {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: var(--white);
+  }
+  .ch-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .channel-row span em {
+    font-style: normal;
+    font-size: 0.75rem;
+    color: var(--white-dim);
+    margin-left: 4px;
+  }
+  .ch-bar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+  }
+  .ch-bar {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--cyan);
+    min-width: 4px;
+    flex-shrink: 0;
+    box-shadow: 0 0 6px rgba(79,195,247,0.4);
+  }
+
+  @media (max-width: 768px) {
+    .about-grid, .client-content, .highlights-list { grid-template-columns: 1fr; }
+    nav .nav-links { display: none; }
+    .channel-header, .channel-row { grid-template-columns: 1.5fr 1fr 1.5fr; }
+    .channel-header span:nth-child(3),
+    .channel-header span:nth-child(5),
+    .channel-row span:nth-child(3),
+    .channel-row span:nth-child(5) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="grid-lines"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="hero-badge">
+    <span>Available for Projects</span>
+  </div>
+
+  <h1 class="hero-name">Thaniyeal P</h1>
+  <p class="hero-title">Senior SEO Analyst &nbsp;·&nbsp; 3 Years Experience</p>
+  <p class="hero-tagline">Driving measurable growth for B2B brands through scalable SEO systems, automation pipelines, and AI-powered workflows.</p>
+
+  <div class="hero-contacts">
+    <a class="contact-pill" href="tel:+916369657142">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      +91 6369657142
+    </a>
+    <a class="contact-pill" href="mailto:pthaniyeal@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      pthaniyeal@gmail.com
+    </a>
+    <a class="contact-pill" href="https://www.linkedin.com/in/thaniyeal" target="_blank">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      LinkedIn
+    </a>
+    <a class="contact-pill" href="#">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Namakkal, Tamil Nadu
+    </a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<div class="section-wrapper bg-alt" id="about">
+  <div class="section-inner">
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal">SEO That Goes Beyond <br>Traditional Optimization</h2>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <p>Senior SEO Analyst with <strong style="color:var(--gold-light)">3 years of experience</strong> driving growth for B2B brands across complex, long sales cycles. Specializes in building scalable SEO systems that focus on impact over output.</p>
+        <br>
+        <p>Built automated SEO pipelines using <strong style="color:var(--cyan)">n8n and MCP</strong> to streamline technical audits, keyword research, on-page optimization and link-building workflows — significantly reducing manual effort while improving execution speed, consistency, and scalability.</p>
+      </div>
+      <div class="reveal-right">
+        <div class="stats-row">
+          <div class="stat-card">
+            <span class="stat-number" data-target="10">0</span>
+            <div class="stat-label">B2B Clients Managed</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="3">0</span>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-suffix="K" data-target="487">0</span>
+            <div class="stat-label">Organic Clicks Driven</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-suffix="M" data-target="26">0</span>
+            <div class="stat-label">Impressions Generated</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="section-wrapper" id="skills">
+  <div class="section-inner">
+    <div class="section-label reveal">What I Do Best</div>
+    <h2 class="section-title reveal">Core Competencies</h2>
+    <div class="skills-grid stagger-children">
+      <div class="skill-card">
+        <div class="skill-icon">🎯</div>
+        <h3>End-to-End B2B SEO</h3>
+        <p>Full-spectrum strategy across technical SEO, on-page, content strategy, link building, and reporting.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>SEO Automation</h3>
+        <p>n8n and MCP pipelines for audits, keyword research, on-page and off-page SEO, and recurring task automation.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🤖</div>
+        <h3>LLM Visibility</h3>
+        <p>Adapting content for modern AI discovery across ChatGPT, Claude, Gemini, and Perplexity.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>Stakeholder Reporting</h3>
+        <p>Turning complex metrics into clear, actionable next steps for leadership and clients.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HIGHLIGHTS -->
+<div class="section-wrapper bg-alt">
+  <div class="section-inner">
+    <div class="highlights-section reveal">
+      <div class="section-label">Key Highlights</div>
+      <h2 class="section-title">What Sets Me Apart</h2>
+      <ul class="highlights-list stagger-children">
+        <li><div class="hl-dot"></div><div>Owned SEO strategy for <strong>10+ B2B clients</strong> across IT, construction, and commercial vehicle sectors.</div></li>
+        <li><div class="hl-dot"></div><div>Built <strong>automated SEO pipelines</strong> to reduce manual effort and improve execution speed and consistency.</div></li>
+        <li><div class="hl-dot"></div><div>Created an <strong>automated outreach system</strong> for scalable link-building: prospecting, personalization, and follow-ups.</div></li>
+        <li><div class="hl-dot"></div><div><strong>Integrated Claude AI, SEMrush, and Ahrefs</strong> into workflows via MCP — enabling AI-driven keyword research, gap analysis, and audits.</div></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- WORK / CLIENTS -->
+<div class="section-wrapper" id="work">
+  <div class="section-inner">
+    <div class="section-label reveal">Experience</div>
+    <h2 class="section-title reveal">Client Project Outcomes</h2>
+    <p class="reveal" style="color:var(--white-dim);margin-bottom:0.5rem;font-size:0.9rem;">Sr. SEO Analyst — Cyces Inovation Labs, Chennai &nbsp;|&nbsp; <em>July 2023 – Present</em></p>
+
+    <!-- CLIENT 1 -->
+    <div class="client-card reveal" id="client-1">
+      <div class="client-header">
+        <div class="client-emoji">🏗️</div>
+        <div class="client-meta">
+          <h3>Construction Industry</h3>
+          <span>United States · B2B SaaS</span>
+        </div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <a class="client-domain" href="http://lumberfi.com" target="_blank">🔗 lumberfi.com</a>
+        <a class="client-domain" href="http://constructionowners.com" target="_blank">🔗 constructionowners.com</a>
+        <a class="client-domain" href="http://builderfax.com" target="_blank">🔗 builderfax.com</a>
+      </div>
+      <div class="client-content">
+        <div class="client-section">
+          <h4>What I Did</h4>
+          <ul>
+            <li>Launched programmatic SEO for laws and wages topics</li>
+            <li>Built recommendations for product capability & competitor comparison pages</li>
+            <li>Delivered content plan: blogs, whitepapers, LinkedIn Pulse articles</li>
+            <li>Proposed and scoped Reddit SEO to capture high-intent conversations</li>
+          </ul>
+        </div>
+        <div class="client-section">
+          <h4>Key Results (12 months)</h4>
+          <div class="results-grid">
+            <div class="result-item">
+              <span class="result-num">49K</span>
+              <div class="result-desc">Organic Clicks (GSC)</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">7.57M</span>
+              <div class="result-desc">Impressions</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">41.8K</span>
+              <div class="result-desc">Total Users (GA4)</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">41.7K</span>
+              <div class="result-desc">New Users</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="divider" style="margin-top:1.5rem;"></div>
+      <div style="margin-top:1rem;">
+        <div class="section-label" style="font-size:0.7rem;margin-bottom:0.75rem;">Tools Used</div>
+        <div class="tools-wrap">
+          <span class="tool-tag">Google Search Console</span>
+          <span class="tool-tag">Google Analytics 4</span>
+          <span class="tool-tag">SEMrush</span>
+          <span class="tool-tag">Ahrefs</span>
+          <span class="tool-tag">Looker Studio</span>
+          <span class="tool-tag">Claude MCP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLIENT 2 -->
+    <div class="client-card reveal" id="client-2">
+      <div class="client-header">
+        <div class="client-emoji">🚚</div>
+        <div class="client-meta">
+          <h3>Commercial Vehicle Manufacturing</h3>
+          <span>India · Enterprise B2B</span>
+        </div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <a class="client-domain" href="http://bharatbenz.com" target="_blank">🔗 bharatbenz.com</a>
+      </div>
+      <div class="client-content">
+        <div class="client-section">
+          <h4>What I Did</h4>
+          <ul>
+            <li>Implemented Bilingual SEO — English & Hindi</li>
+            <li>Conversion Rate Optimization across key landing pages</li>
+            <li>Deep technical SEO auditing and fixes</li>
+          </ul>
+        </div>
+        <div class="client-section">
+          <h4>Key Results (12 months)</h4>
+          <div class="results-grid">
+            <div class="result-item">
+              <span class="result-num">438K</span>
+              <div class="result-desc">Organic Clicks</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">18.8M</span>
+              <div class="result-desc">Impressions</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">314K</span>
+              <div class="result-desc">Total Users</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">480–500</span>
+              <div class="result-desc">Monthly Leads</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLIENT 3: STARTEK -->
+    <div class="client-card reveal" id="client-3">
+      <div class="client-header">
+        <div class="client-emoji">🎧</div>
+        <div class="client-meta">
+          <h3>Customer Experience &amp; BPO</h3>
+          <span>Global Enterprise · B2B Services</span>
+        </div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <a class="client-domain" href="http://startek.com" target="_blank">🔗 startek.com</a>
+      </div>
+
+      <div class="client-content">
+        <div class="client-section">
+          <h4>What I Did</h4>
+          <ul>
+            <li>Organic search growth strategy for a global enterprise BPO brand</li>
+            <li>On-page SEO across service and solution pages</li>
+            <li>Traffic channel analysis and engagement optimization</li>
+            <li>Content strategy to improve organic share vs. direct traffic</li>
+          </ul>
+        </div>
+        <div class="client-section">
+          <h4>Key Results — Last 12 Months (GA4)</h4>
+          <div class="results-grid">
+            <div class="result-item">
+              <span class="result-num">308K</span>
+              <div class="result-desc">Total Users</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">281K</span>
+              <div class="result-desc">New Users</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">1.38M</span>
+              <div class="result-desc">Total Views</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">74.84%</span>
+              <div class="result-desc">Engagement Rate</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">367K</span>
+              <div class="result-desc">Sessions</div>
+            </div>
+            <div class="result-item">
+              <span class="result-num">21s</span>
+              <div class="result-desc">Avg. Engagement / Session</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ORGANIC SEARCH HIGHLIGHT -->
+      <div class="divider" style="margin-top:2rem;"></div>
+      <div style="margin-top:1.5rem;">
+        <div class="section-label" style="font-size:0.7rem;margin-bottom:1rem;">Organic Search Performance — 12 Months</div>
+        <div class="channel-table">
+          <div class="channel-header">
+            <span>Channel</span>
+            <span>Users</span>
+            <span>Sessions</span>
+            <span>Eng. Rate</span>
+            <span>Avg. Eng. Time</span>
+          </div>
+          <div class="channel-row">
+            <span class="ch-name"><span class="ch-dot" style="background:#4fc3f7"></span>Organic Search</span>
+            <span>186,468 <em>60.52%</em></span>
+            <span>223,920</span>
+            <span class="ch-bar-wrap"><span class="ch-bar" style="width:78.89%"></span>78.89%</span>
+            <span>21s</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OTHER NOTABLE CLIENTS -->
+    <div class="reveal">
+      <h3 class="subsection-title" style="margin-top:2.5rem;margin-bottom:0.5rem;">Other Notable Clients</h3>
+      <p style="color:var(--white-dim);font-size:0.9rem;margin-bottom:1rem;">A diverse portfolio of B2B and enterprise clients across sectors.</p>
+      <div class="other-clients">
+        <div class="other-client-tag">realtyofamerica.com</div>
+        <div class="other-client-tag">baserock.ai</div>
+        <div class="other-client-tag">bifrost.ai</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TIMELINE: EDUCATION & CAREER -->
+<div class="timeline-section bg-alt" id="timeline">
+  <div class="timeline-inner">
+    <div class="section-label reveal">Education &amp; Career</div>
+    <h2 class="section-title reveal">My Journey</h2>
+    <p class="reveal" style="color:var(--white-dim);font-size:0.95rem;max-width:560px;">From campus to career — a timeline of milestones that shaped my expertise in SEO and digital marketing.</p>
+
+    <div class="timeline">
+
+      <!-- 2019: College starts -->
+      <div class="tl-item edu-dot">
+        <div class="tl-card">
+          <div class="tl-year">2019</div>
+          <h3>B.Tech Information Technology</h3>
+          <div class="tl-sub">KSR College of Engineering, Namakkal</div>
+          <p>Began undergraduate studies in Information Technology, building a strong foundation in programming, networking, and web technologies.</p>
+          <span class="tl-badge">B.Tech · IT</span>
+        </div>
+      </div>
+
+      <!-- 2023: Internship -->
+      <div class="tl-item right cyan-dot">
+        <div class="tl-card">
+          <div class="tl-year">Jan 2023 – May 2023 · 5 Months</div>
+          <h3>Digital Marketing Specialist Intern</h3>
+          <div class="tl-sub">Joy Technologies</div>
+          <p>First hands-on exposure to digital marketing — worked across SEO, social media, and paid campaigns, building practical skills before graduation.</p>
+          <span class="tl-badge cyan">Internship</span>
+        </div>
+      </div>
+
+      <!-- 2023: Graduation -->
+      <div class="tl-item edu-dot">
+        <div class="tl-card">
+          <div class="tl-year">2023</div>
+          <h3>Graduated with 8.4 CGPA</h3>
+          <div class="tl-sub">KSR College of Engineering</div>
+          <p>Completed B.Tech in Information Technology with a strong academic record of <strong style="color:#a78bfa">8.4 CGPA</strong>, earning distinction.</p>
+          <span class="tl-badge">🎓 Distinction</span>
+        </div>
+      </div>
+
+      <!-- 2023: Joined Cyces -->
+      <div class="tl-item right cyan-dot">
+        <div class="tl-card">
+          <div class="tl-year">July 2023</div>
+          <h3>SEO Analyst</h3>
+          <div class="tl-sub">Cyces Inovation Labs, Chennai</div>
+          <p>Joined Cyces as an SEO Analyst, working on B2B client portfolios across construction, automotive, and enterprise technology sectors.</p>
+          <span class="tl-badge cyan">Full-time · SEO</span>
+        </div>
+      </div>
+
+      <!-- 2025: Promoted -->
+      <div class="tl-item">
+        <div class="tl-card">
+          <div class="tl-year">January 2025 · Present</div>
+          <h3>Senior SEO Analyst</h3>
+          <div class="tl-sub">Cyces Inovation Labs, Chennai</div>
+          <p>Promoted to Sr. SEO Analyst — leading client SEO strategy, building AI-powered automation pipelines, and owning end-to-end performance for 10+ B2B brands.</p>
+          <span class="tl-badge gold">Promotion · Current Role</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <h2>Let's Work Together</h2>
+  <p>Open to new opportunities, consulting, and collaborations.</p>
+  <div class="footer-links">
+    <a class="footer-btn" href="mailto:pthaniyeal@gmail.com">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Email Me
+    </a>
+    <a class="footer-btn" href="tel:+916369657142">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      Call Me
+    </a>
+    <a class="footer-btn" href="https://www.linkedin.com/in/thaniyeal" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      LinkedIn
+    </a>
+  </div>
+  <div class="copyright">© 2026 Thaniyeal P · Sr. SEO Analyst · Built with care</div>
+</footer>
+
+<script>
+// ====== SCROLL REVEAL ======
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger-children, .tl-item').forEach(el => {
+  observer.observe(el);
+});
+
+// ====== COUNT UP ANIMATION ======
+function animateCount(el) {
+  const target = parseFloat(el.dataset.target);
+  const suffix = el.dataset.suffix || '';
+  const prefix = el.dataset.prefix || '';
+  const duration = 1800;
+  const start = performance.now();
+
+  function update(now) {
+    const elapsed = now - start;
+    const progress = Math.min(elapsed / duration, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    const val = target * ease;
+    el.textContent = prefix + (val >= 10 ? Math.floor(val) : val.toFixed(1)) + suffix;
+    if (progress < 1) requestAnimationFrame(update);
+    else el.textContent = prefix + target + suffix;
+  }
+  requestAnimationFrame(update);
+}
+
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCount(entry.target);
+      countObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('[data-target]').forEach(el => countObserver.observe(el));
+
+// ====== MOUSE GLOW ON CLIENT CARDS ======
+document.querySelectorAll('.client-card').forEach(card => {
+  card.addEventListener('mousemove', (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width * 100).toFixed(1);
+    const y = ((e.clientY - rect.top) / rect.height * 100).toFixed(1);
+    card.style.setProperty('--mx', x + '%');
+    card.style.setProperty('--my', y + '%');
+  });
+});
+
+// ====== PARALLAX HERO ORBS ======
+document.addEventListener('mousemove', (e) => {
+  const x = (e.clientX / window.innerWidth - 0.5) * 20;
+  const y = (e.clientY / window.innerHeight - 0.5) * 20;
+  document.querySelectorAll('.orb').forEach((orb, i) => {
+    const factor = (i + 1) * 0.4;
+    orb.style.transform = `translate(${x * factor}px, ${y * factor}px)`;
+  });
+});
+</script>
+</body>
+</html>
